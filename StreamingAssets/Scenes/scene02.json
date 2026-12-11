@@ -1,0 +1,688 @@
+{
+  "id": "scene02",
+  "title": "Scene 2 - Pre-start meeting",
+  "video": "scene02.mp4",
+  "fps": 24,
+  "duration": 151.2917,
+  "speakers": {
+    "Blue G": "#5AA9FF",
+    "Green G": "#9CCB5A",
+    "Jaffa": "#FFB347"
+  },
+  "subtitles": [
+    {
+      "id": "S02_L01",
+      "speaker": "Green G",
+      "text": "Good morning Jaffas",
+      "start": 3.9833,
+      "end": 5.4133
+    },
+    {
+      "id": "S02_L03",
+      "speaker": "Jaffa",
+      "text": "Hello Blue G and Green G",
+      "start": 5.8167,
+      "end": 8.7767
+    },
+    {
+      "id": "S02_L02",
+      "speaker": "Blue G",
+      "text": "Good morning everyone it is great to see we are happy and looking forward to an interesting day",
+      "start": 16.0667,
+      "end": 20.3567
+    },
+    {
+      "id": "S02_L04",
+      "speaker": "Jaffa",
+      "text": "We are ready to go, let's get started",
+      "start": 20.775,
+      "end": 24.415
+    },
+    {
+      "id": "S02_L05",
+      "speaker": "Green G",
+      "text": "Great to feel the enthusiasm and we will get moving as soon as the pre-start safety meeting is done",
+      "start": 24.9,
+      "end": 30.41
+    },
+    {
+      "id": "S02_L06",
+      "speaker": "Jaffa",
+      "text": "One step ahead of you, that's all done, let's go",
+      "start": 30.8167,
+      "end": 36.0867
+    },
+    {
+      "id": "S02_L07",
+      "speaker": "Blue G",
+      "text": "Well it's a good chance to check we are all fit and well, besides we still have to plan the job",
+      "start": 36.5667,
+      "end": 41.4167
+    },
+    {
+      "id": "S02_L08",
+      "speaker": "Jaffa",
+      "text": "OK let's get it over and done with, then we can crack some rocks, fill up the bags and get back in the air-conditioning",
+      "start": 41.9,
+      "end": 50.22
+    },
+    {
+      "id": "S02_L09",
+      "speaker": "Green G",
+      "text": "Great who wants to run the meeting?",
+      "start": 50.8167,
+      "end": 53.0567
+    },
+    {
+      "id": "S02_L10",
+      "speaker": "Green G",
+      "text": "OK OK I got it. Roll call:",
+      "start": 56.65,
+      "end": 59.53
+    },
+    {
+      "id": "S02_L11",
+      "speaker": "Jaffa",
+      "text": "Orange Jaffa",
+      "start": 60.3167,
+      "end": 61.4767
+    },
+    {
+      "id": "S02_L12",
+      "speaker": "Jaffa",
+      "text": "Blue Jaffa",
+      "start": 62.1917,
+      "end": 63.3617
+    },
+    {
+      "id": "S02_L13",
+      "speaker": "Jaffa",
+      "text": "White Jaffa",
+      "start": 64.0667,
+      "end": 65.2467
+    },
+    {
+      "id": "S02_L14",
+      "speaker": "Blue G",
+      "text": "Blue G",
+      "start": 65.9417,
+      "end": 66.8417
+    },
+    {
+      "id": "S02_L15",
+      "speaker": "Green G",
+      "text": "Last but not least, Green G",
+      "start": 67.275,
+      "end": 69.495
+    },
+    {
+      "id": "S02_L16",
+      "speaker": "Green G",
+      "text": "Any incidents in the last shift or since then?",
+      "start": 70.0667,
+      "end": 72.8867
+    },
+    {
+      "id": "S02_L17",
+      "speaker": "Green G",
+      "text": "Are you OK White Jaffa?",
+      "start": 85.4833,
+      "end": 87.2133
+    },
+    {
+      "id": "S02_L17b",
+      "speaker": "Jaffa",
+      "text": "Nothing to see here",
+      "start": 87.8167,
+      "end": 89.2667
+    },
+    {
+      "id": "S02_L18",
+      "speaker": "Blue G",
+      "text": "Have you had your oil seals checked this month?",
+      "start": 91.0667,
+      "end": 93.4267
+    },
+    {
+      "id": "S02_L19",
+      "speaker": "Jaffa",
+      "text": "Sure did, 5 weeks ago",
+      "start": 93.9417,
+      "end": 97.3317
+    },
+    {
+      "id": "S02_L20",
+      "speaker": "Jaffa",
+      "text": "(groans)",
+      "start": 97.6083,
+      "end": 98.3183
+    },
+    {
+      "id": "S02_L21",
+      "speaker": "Blue G",
+      "text": "Did everyone get their seals checked?",
+      "start": 98.8167,
+      "end": 100.6967
+    },
+    {
+      "id": "S02_L21b",
+      "speaker": "Jaffa",
+      "text": "Yes here is the service record",
+      "start": 101.6917,
+      "end": 103.8617
+    },
+    {
+      "id": "S02_L22",
+      "speaker": "Jaffa",
+      "text": "Yep all done",
+      "start": 104.3583,
+      "end": 105.7183
+    },
+    {
+      "id": "S02_L23",
+      "speaker": "Jaffa",
+      "text": "We told you not to miss that service",
+      "start": 106.025,
+      "end": 108.295
+    },
+    {
+      "id": "S02_L24",
+      "speaker": "Blue G",
+      "text": "What do we think team, are we all compliant with fitness for work?",
+      "start": 108.775,
+      "end": 112.545
+    },
+    {
+      "id": "S02_L25",
+      "speaker": "Jaffa",
+      "text": "No",
+      "start": 113.4417,
+      "end": 114.2217
+    },
+    {
+      "id": "S02_L26",
+      "speaker": "Blue G",
+      "text": "Well we can't leave someone here leaking oil.",
+      "start": 114.7333,
+      "end": 116.9633
+    },
+    {
+      "id": "S02_L27",
+      "speaker": "Green G",
+      "text": "Can you squeeze the seal with your good arm and stop that leak, maybe one of the Jaffas can escort you to a service bay",
+      "start": 117.4833,
+      "end": 124.8433
+    },
+    {
+      "id": "S02_L28",
+      "speaker": "Jaffa",
+      "text": "No",
+      "start": 125.15,
+      "end": 125.93
+    },
+    {
+      "id": "S02_L29",
+      "speaker": "Jaffa",
+      "text": "It's bad enough 2 of us have to do the work of 3 let alone leave 1 of us to do the whole job",
+      "start": 126.4417,
+      "end": 131.7117
+    },
+    {
+      "id": "S02_L30",
+      "speaker": "Jaffa",
+      "text": "In that case I volunteer as escort",
+      "start": 132.275,
+      "end": 135.455
+    },
+    {
+      "id": "S02_L31",
+      "speaker": "Jaffa",
+      "text": "It's ok – leave it to me to clean up any spilt oil",
+      "start": 137.8583,
+      "end": 142.4183
+    },
+    {
+      "id": "S02_L31b",
+      "speaker": "Blue G",
+      "text": "It looks like the leak has stopped, keep your hand on the seal",
+      "start": 143.6083,
+      "end": 147.2583
+    }
+  ],
+  "interactions": [
+    {
+      "id": "spot_leak",
+      "type": "tap",
+      "start": 74.4583,
+      "end": 82.0417,
+      "prompt": "Tap the problem you spot",
+      "radius": 0.14,
+      "track": [
+        {
+          "t": 74.4583,
+          "x": 0.9404,
+          "y": 0.0453
+        },
+        {
+          "t": 74.5417,
+          "x": 0.9023,
+          "y": 0.0703
+        },
+        {
+          "t": 74.625,
+          "x": 0.8521,
+          "y": 0.1012
+        },
+        {
+          "t": 74.7083,
+          "x": 0.7956,
+          "y": 0.1328
+        },
+        {
+          "t": 74.7917,
+          "x": 0.7375,
+          "y": 0.1615
+        },
+        {
+          "t": 74.875,
+          "x": 0.6813,
+          "y": 0.1847
+        },
+        {
+          "t": 74.9583,
+          "x": 0.6303,
+          "y": 0.2016
+        },
+        {
+          "t": 75.0417,
+          "x": 0.5872,
+          "y": 0.2125
+        },
+        {
+          "t": 75.125,
+          "x": 0.5552,
+          "y": 0.2184
+        },
+        {
+          "t": 75.2083,
+          "x": 0.5374,
+          "y": 0.2207
+        },
+        {
+          "t": 75.2917,
+          "x": 0.5327,
+          "y": 0.221
+        },
+        {
+          "t": 75.375,
+          "x": 0.5165,
+          "y": 0.2223
+        },
+        {
+          "t": 75.4583,
+          "x": 0.4879,
+          "y": 0.2241
+        },
+        {
+          "t": 75.5417,
+          "x": 0.4505,
+          "y": 0.2239
+        },
+        {
+          "t": 75.625,
+          "x": 0.4079,
+          "y": 0.2209
+        },
+        {
+          "t": 75.7083,
+          "x": 0.3637,
+          "y": 0.2143
+        },
+        {
+          "t": 75.7917,
+          "x": 0.3213,
+          "y": 0.2049
+        },
+        {
+          "t": 75.875,
+          "x": 0.285,
+          "y": 0.1945
+        },
+        {
+          "t": 75.9583,
+          "x": 0.2589,
+          "y": 0.1856
+        },
+        {
+          "t": 76.0417,
+          "x": 0.2478,
+          "y": 0.1816
+        },
+        {
+          "t": 76.125,
+          "x": 0.2402,
+          "y": 0.1811
+        },
+        {
+          "t": 76.2083,
+          "x": 0.2163,
+          "y": 0.1792
+        },
+        {
+          "t": 76.2917,
+          "x": 0.1793,
+          "y": 0.1746
+        },
+        {
+          "t": 76.375,
+          "x": 0.1323,
+          "y": 0.1656
+        },
+        {
+          "t": 76.4583,
+          "x": 0.0785,
+          "y": 0.1511
+        },
+        {
+          "t": 76.5417,
+          "x": 0.0219,
+          "y": 0.1317
+        },
+        {
+          "t": 77.5417,
+          "x": 0.0026,
+          "y": 0.2016
+        },
+        {
+          "t": 77.625,
+          "x": 0.0356,
+          "y": 0.239
+        },
+        {
+          "t": 77.7083,
+          "x": 0.0727,
+          "y": 0.2798
+        },
+        {
+          "t": 77.7917,
+          "x": 0.1143,
+          "y": 0.3234
+        },
+        {
+          "t": 77.875,
+          "x": 0.1603,
+          "y": 0.368
+        },
+        {
+          "t": 77.9583,
+          "x": 0.2106,
+          "y": 0.4121
+        },
+        {
+          "t": 78.0417,
+          "x": 0.2645,
+          "y": 0.4532
+        },
+        {
+          "t": 78.125,
+          "x": 0.321,
+          "y": 0.4888
+        },
+        {
+          "t": 78.2083,
+          "x": 0.378,
+          "y": 0.5168
+        },
+        {
+          "t": 78.2917,
+          "x": 0.4331,
+          "y": 0.5367
+        },
+        {
+          "t": 78.375,
+          "x": 0.483,
+          "y": 0.5479
+        },
+        {
+          "t": 78.4583,
+          "x": 0.5241,
+          "y": 0.5529
+        },
+        {
+          "t": 78.5417,
+          "x": 0.5526,
+          "y": 0.5541
+        },
+        {
+          "t": 78.625,
+          "x": 0.5657,
+          "y": 0.5544
+        },
+        {
+          "t": 78.7083,
+          "x": 0.5662,
+          "y": 0.5547
+        },
+        {
+          "t": 78.7917,
+          "x": 0.566,
+          "y": 0.555
+        },
+        {
+          "t": 78.875,
+          "x": 0.5657,
+          "y": 0.5553
+        },
+        {
+          "t": 78.9583,
+          "x": 0.5654,
+          "y": 0.5555
+        },
+        {
+          "t": 79.0417,
+          "x": 0.5651,
+          "y": 0.5559
+        },
+        {
+          "t": 79.125,
+          "x": 0.5648,
+          "y": 0.5562
+        },
+        {
+          "t": 79.2083,
+          "x": 0.5646,
+          "y": 0.5563
+        },
+        {
+          "t": 79.2917,
+          "x": 0.5644,
+          "y": 0.5565
+        },
+        {
+          "t": 79.375,
+          "x": 0.5642,
+          "y": 0.5566
+        },
+        {
+          "t": 79.4583,
+          "x": 0.564,
+          "y": 0.5566
+        },
+        {
+          "t": 79.5417,
+          "x": 0.5639,
+          "y": 0.5566
+        },
+        {
+          "t": 79.625,
+          "x": 0.5637,
+          "y": 0.5568
+        },
+        {
+          "t": 79.7083,
+          "x": 0.5637,
+          "y": 0.5566
+        },
+        {
+          "t": 79.7917,
+          "x": 0.5636,
+          "y": 0.5564
+        },
+        {
+          "t": 79.875,
+          "x": 0.5636,
+          "y": 0.5563
+        },
+        {
+          "t": 79.9583,
+          "x": 0.5636,
+          "y": 0.5564
+        },
+        {
+          "t": 80.0417,
+          "x": 0.5636,
+          "y": 0.5562
+        },
+        {
+          "t": 80.125,
+          "x": 0.5637,
+          "y": 0.5559
+        },
+        {
+          "t": 80.2083,
+          "x": 0.5638,
+          "y": 0.5558
+        },
+        {
+          "t": 80.2917,
+          "x": 0.564,
+          "y": 0.5556
+        },
+        {
+          "t": 80.375,
+          "x": 0.5642,
+          "y": 0.5555
+        },
+        {
+          "t": 80.4583,
+          "x": 0.5647,
+          "y": 0.5557
+        },
+        {
+          "t": 80.5417,
+          "x": 0.5656,
+          "y": 0.5558
+        },
+        {
+          "t": 80.625,
+          "x": 0.5662,
+          "y": 0.5534
+        },
+        {
+          "t": 80.7083,
+          "x": 0.5657,
+          "y": 0.5439
+        },
+        {
+          "t": 80.7917,
+          "x": 0.5641,
+          "y": 0.5285
+        },
+        {
+          "t": 80.875,
+          "x": 0.5618,
+          "y": 0.5084
+        },
+        {
+          "t": 80.9583,
+          "x": 0.5588,
+          "y": 0.4843
+        },
+        {
+          "t": 81.0417,
+          "x": 0.5554,
+          "y": 0.4578
+        },
+        {
+          "t": 81.125,
+          "x": 0.5519,
+          "y": 0.4303
+        },
+        {
+          "t": 81.2083,
+          "x": 0.5484,
+          "y": 0.4037
+        },
+        {
+          "t": 81.2917,
+          "x": 0.5451,
+          "y": 0.3803
+        },
+        {
+          "t": 81.375,
+          "x": 0.5425,
+          "y": 0.3615
+        },
+        {
+          "t": 81.4583,
+          "x": 0.5405,
+          "y": 0.3498
+        },
+        {
+          "t": 81.5417,
+          "x": 0.5396,
+          "y": 0.3468
+        },
+        {
+          "t": 81.625,
+          "x": 0.5393,
+          "y": 0.3502
+        },
+        {
+          "t": 81.7083,
+          "x": 0.5389,
+          "y": 0.3542
+        },
+        {
+          "t": 81.7917,
+          "x": 0.5384,
+          "y": 0.3585
+        },
+        {
+          "t": 81.875,
+          "x": 0.5379,
+          "y": 0.3631
+        },
+        {
+          "t": 81.9583,
+          "x": 0.5373,
+          "y": 0.3676
+        },
+        {
+          "t": 82.0417,
+          "x": 0.5367,
+          "y": 0.372
+        }
+      ],
+      "hitText": "Well spotted. White Jaffa is leaking oil from its knee.",
+      "missText": "Look again. White Jaffa is dripping oil from its knee onto the ground.",
+      "pauseOnResult": true
+    },
+    {
+      "id": "fitness_choice",
+      "type": "choice",
+      "at": 112.625,
+      "question": "Is the team fit for work?",
+      "options": [
+        {
+          "text": "No, White Jaffa is not fit for work",
+          "outcome": "One team member was assessed as not fit for work and accompanied to the service bay by another team member. A check of the environment showed no remaining hazards or contaminants."
+        },
+        {
+          "text": "Yes, everyone is fit for work",
+          "outcome": "Well White Jaffa just showed an oil leak and a non-compliant service schedule. It won't be appropriate for them to work in that condition and we have a duty of care to provide the support they need. In simple terms, they need to be escorted to the service bay and we document the incident which can be investigated when they return to work."
+        }
+      ]
+    }
+  ]
+}

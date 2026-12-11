@@ -1,0 +1,7 @@
+{
+  "scenes": [
+    {"id":"scene01","title":"Scene 1 - Arrival","json":"scene01.json"},
+    {"id":"scene02","title":"Scene 2 - Pre-start meeting","json":"scene02.json"},
+    {"id":"scene03","title":"Scene 3 - The ore stockpile","json":"scene03.json"}
+  ]
+}

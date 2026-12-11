@@ -1,0 +1,137 @@
+{
+  "id": "scene03",
+  "title": "Scene 3 - The ore stockpile",
+  "video": "scene03.mp4",
+  "fps": 24,
+  "duration": 119.5417,
+  "speakers": {
+    "Blue G": "#5AA9FF",
+    "Green G": "#9CCB5A",
+    "Jaffa": "#FFB347",
+    "B-Rock": "#F2545B",
+    "Big Boss": "#B48CFF",
+    "Blue G and Green G": "#E3E7EA"
+  },
+  "subtitles": [
+    {
+      "id": "S03_L00",
+      "speaker": "Jaffa",
+      "text": "Oh oh, I think he wants to tell us what to do",
+      "start": 0.7283,
+      "end": 3.8083
+    },
+    {
+      "id": "S03_L01",
+      "speaker": "B-Rock",
+      "text": "What are you lot doing here? This is an ore stockpile. Don't you know ore plus waste equals more ore. Ha Ha. Make sure it stays that way. I want all of this dirt sent to the mill",
+      "start": 4.6083,
+      "end": 18.5683
+    },
+    {
+      "id": "S03_L02",
+      "speaker": "Jaffa",
+      "text": "You heard the man. This is ore. No need to sample it now. I better go help Blue Jaffa with the escort",
+      "start": 22.5667,
+      "end": 32.1767
+    },
+    {
+      "id": "S03_L03",
+      "speaker": "Blue G",
+      "text": "Got a radio call coming in, stand by",
+      "start": 33.1083,
+      "end": 36.6783
+    },
+    {
+      "id": "S03_L04",
+      "speaker": "Big Boss",
+      "text": "Copy geos, both green and blue, I know you are there. Sort the ore stockpile out. The mill is flooded with waste rock and you are supposed to be in charge of grade control. So control. Got it?",
+      "start": 36.8333,
+      "end": 53.1333
+    },
+    {
+      "id": "S03_L05",
+      "speaker": "Jaffa",
+      "text": "(groans)",
+      "start": 54.5667,
+      "end": 55.3467
+    },
+    {
+      "id": "S03_L06",
+      "speaker": "Green G",
+      "text": "I think we better plan the sampling program",
+      "start": 56.9417,
+      "end": 59.3917
+    },
+    {
+      "id": "S03_L07",
+      "speaker": "Blue G",
+      "text": "Yes the samples need to be representative, whatever that means",
+      "start": 59.8167,
+      "end": 63.7667
+    },
+    {
+      "id": "S03_L08",
+      "speaker": "Green G",
+      "text": "It means we don't want the samples biased as high grade or low grade. It seems a lot of people have their own bias around here.",
+      "start": 64.1917,
+      "end": 71.5017
+    },
+    {
+      "id": "S03_L09",
+      "speaker": "Green G",
+      "text": "But we need to get the samples that represent the rocks around them otherwise our results will be wrong too",
+      "start": 73.9,
+      "end": 79.91
+    },
+    {
+      "id": "S03_L10",
+      "speaker": "Jaffa",
+      "text": "Don't forget, 3 kilograms maximum for each sample, or the Jaffa goes on strike.",
+      "start": 80.3167,
+      "end": 87.9267
+    },
+    {
+      "id": "S03_L11",
+      "speaker": "Green G",
+      "text": "That is not right we can take heavier samples, say 6 kilograms and the lab can crush and split to 3 kilograms.",
+      "start": 88.3583,
+      "end": 95.5783
+    },
+    {
+      "id": "S03_L12",
+      "speaker": "Jaffa",
+      "text": "I hope Blue Jaffa comes back soon",
+      "start": 95.9833,
+      "end": 98.4333
+    },
+    {
+      "id": "S03_L13",
+      "speaker": "Blue G",
+      "text": "Let's check the trucking sheets from yesterday",
+      "start": 98.9417,
+      "end": 101.0517
+    },
+    {
+      "id": "S03_L14",
+      "speaker": "Blue G",
+      "text": "Looks like about 40 truckloads dumped here from 2 or 3 sources.",
+      "start": 103.275,
+      "end": 107.065
+    },
+    {
+      "id": "S03_L15",
+      "speaker": "Green G",
+      "text": "We need to figure out the total number of samples, the spacing between the samples and the weight of each sample. How do we do that?",
+      "start": 107.5667,
+      "end": 115.7167
+    },
+    {
+      "id": "S03_L16",
+      "speaker": "Blue G and Green G",
+      "text": "Ask AI-G",
+      "start": 116.525,
+      "end": 117.845
+    }
+  ],
+  "interactions": []
+}

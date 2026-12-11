@@ -1,0 +1,83 @@
+{
+  "id": "scene01",
+  "title": "Scene 1 - Arrival",
+  "video": "scene01.mp4",
+  "fps": 24,
+  "duration": 32.0,
+  "speakers": {
+    "Blue G": "#5AA9FF",
+    "Green G": "#9CCB5A",
+    "Jaffa": "#FFB347"
+  },
+  "subtitles": [
+    {
+      "id": "S01_L01",
+      "speaker": "Blue G",
+      "text": "Look Green G, the Jaffas are on site and ready to start work",
+      "start": 7.13,
+      "end": 10.77
+    },
+    {
+      "id": "S01_L02",
+      "speaker": "Green G",
+      "text": "Well spotted Blue G, let's land beside them and meet the team",
+      "start": 11.4583,
+      "end": 16.1783
+    }
+  ],
+  "interactions": [
+    {
+      "id": "tap_jaffas",
+      "type": "tap",
+      "start": 28.0,
+      "end": 31.5,
+      "prompt": "Tap the Jaffas",
+      "radius": 0.32,
+      "track": [
+        {
+          "t": 28.0,
+          "x": 0.5014,
+          "y": 0.5402
+        },
+        {
+          "t": 28.5,
+          "x": 0.5014,
+          "y": 0.5352
+        },
+        {
+          "t": 29.0,
+          "x": 0.5015,
+          "y": 0.5304
+        },
+        {
+          "t": 29.5,
+          "x": 0.5016,
+          "y": 0.5276
+        },
+        {
+          "t": 30.0,
+          "x": 0.5017,
+          "y": 0.5281
+        },
+        {
+          "t": 30.5,
+          "x": 0.5017,
+          "y": 0.5317
+        },
+        {
+          "t": 31.0,
+          "x": 0.5015,
+          "y": 0.5369
+        },
+        {
+          "t": 31.5,
+          "x": 0.5013,
+          "y": 0.5416
+        }
+      ],
+      "hitText": "These are the Jaffas, the field assistants.",
+      "missText": "The Jaffas are the three robots in front of you, the field assistants.",
+      "pauseOnResult": true
+    }
+  ]
+}
