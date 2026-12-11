@@ -1,0 +1,153 @@
+{
+  "id": "scene04",
+  "title": "Scene 4 - AI-G joins",
+  "video": "scene04.mp4",
+  "fps": 24,
+  "duration": 39.1667,
+  "speakers": {
+    "AI-G": "#FFD84A",
+    "Blue G": "#5AA9FF",
+    "Green G": "#9CCB5A",
+    "Jaffa": "#FFB347"
+  },
+  "subtitles": [
+    {
+      "id": "S04_L01",
+      "speaker": "AI-G",
+      "text": "Hey everyone. Looking good. What are we doing today? Just ask AI-G if you need any help on how to do the job",
+      "start": 3.3583,
+      "end": 11.3883
+    },
+    {
+      "id": "S04_L02",
+      "speaker": "Green G",
+      "text": "We need to sample this stockpile and report if it is ore or waste",
+      "start": 11.8167,
+      "end": 15.2367
+    },
+    {
+      "id": "S04_L03",
+      "speaker": "AI-G",
+      "text": "OK I will give you some options but before I do let me check the assumptions",
+      "start": 15.65,
+      "end": 20.19
+    },
+    {
+      "id": "S04_L04",
+      "speaker": "AI-G",
+      "text": "Click on any of the assumptions if you want more detail to add to the final report",
+      "start": 21.1917,
+      "end": 25.6917
+    },
+    {
+      "id": "S04_L05",
+      "speaker": "Green G",
+      "text": "It's a good start and at least we can tell our cross shift how we designed the program and we can follow up to document any changes",
+      "start": 26.4833,
+      "end": 33.4433
+    },
+    {
+      "id": "S04_L06",
+      "speaker": "AI-G",
+      "text": "OK here is the draft sample plan",
+      "start": 33.8583,
+      "end": 36.2883
+    }
+  ],
+  "interactions": [
+    {
+      "id": "assumptions",
+      "type": "list",
+      "start": 20.0417,
+      "pauseAt": 25.5417,
+      "title": "Assumptions",
+      "items": [
+        {
+          "text": "There are 40 truck dumped piles and although there is some overlap we can still see each truck dump",
+          "detail": "PLACEHOLDER - more detail for assumption 1 will be added here."
+        },
+        {
+          "text": "Once the stockpiles are flattened we can only sample an average grade but if we sample now we can discriminate ore and waste",
+          "detail": "PLACEHOLDER - more detail for assumption 2 will be added here."
+        },
+        {
+          "text": "The ore-waste grade distinction is set by the cut-off grade authorised by Big Boss",
+          "detail": "PLACEHOLDER - more detail for assumption 3 will be added here."
+        },
+        {
+          "text": "At least 30 samples are required for a statistical estimate of the mean grade",
+          "detail": "PLACEHOLDER - more detail for assumption 4 will be added here."
+        },
+        {
+          "text": "30 samples is the standard laboratory batch not counting the QAQC samples you are going to add",
+          "detail": "PLACEHOLDER - more detail for assumption 5 will be added here."
+        },
+        {
+          "text": "The bigger the sample the less noise we will get in the assay range, 6 kg is better than 3 kg but it is more work and the sample bags may break",
+          "detail": "PLACEHOLDER - more detail for assumption 6 will be added here."
+        },
+        {
+          "text": "The particle size needs to be in a similar range 10-100 mm otherwise we will get a bias in grade created by sizing",
+          "detail": "PLACEHOLDER - more detail for assumption 7 will be added here."
+        }
+      ]
+    },
+    {
+      "id": "sample_plan",
+      "type": "list",
+      "start": 36.125,
+      "pauseAt": 37.125,
+      "title": "Draft sample plan",
+      "items": [
+        {
+          "text": "Use routine sample bags until we do a sampling study to justify changing. So use 3 kg capacity bags",
+          "detail": ""
+        },
+        {
+          "text": "Each sample bag is pre-numbered with indelible ink so there will be no missing sample numbers or duplicates",
+          "detail": ""
+        },
+        {
+          "text": "Site Operating Procedure for ROM sampling recommends 10-100 mm size particle sampling using a scoop capable of 1 kg sample - don't use a teaspoon",
+          "detail": ""
+        },
+        {
+          "text": "Take one sample from each stockpile avoiding the coarse outside rill so we may have to use a pick or shovel to get past that",
+          "detail": ""
+        },
+        {
+          "text": "Do not walk up ROM stockpiles for risk of trips and falls",
+          "detail": ""
+        },
+        {
+          "text": "Site Operating Procedures recommend field (ROM) duplicates every 20th sample",
+          "detail": ""
+        },
+        {
+          "text": "Suggest fixing sample numbers ending in 20, 40, 60 etc as the duplicates",
+          "detail": ""
+        },
+        {
+          "text": "Site Operating Procedures recommend 1:40 field blanks",
+          "detail": ""
+        },
+        {
+          "text": "Suggest fixing sample numbers ending in 35, 70 etc for blanks",
+          "detail": ""
+        },
+        {
+          "text": "Site Operating Procedures recommend use of beach sand for blanks with 3 kg of sand in each blank bag",
+          "detail": ""
+        },
+        {
+          "text": "Assemble all of the bags in lines before loading and sending to the laboratory",
+          "detail": ""
+        },
+        {
+          "text": "I will show you the sample despatch procedure when we get that far",
+          "detail": ""
+        }
+      ]
+    }
+  ]
+}
