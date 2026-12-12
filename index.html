@@ -46,6 +46,27 @@
       var loadingFill = document.querySelector("#loading-fill");
       var errorText = document.querySelector("#error");
       var fullscreenButton = document.querySelector("#fullscreen-button");
+      var unlockedVideos = [];
+      var createDocumentElement = Document.prototype.createElement;
+
+      Object.defineProperty(HTMLMediaElement.prototype, "audioTracks", { get: function () { return undefined; } });
+
+      Document.prototype.createElement = function (tagName) {
+        if (String(tagName).toLowerCase() === "video" && unlockedVideos.length) return unlockedVideos.shift();
+        return createDocumentElement.apply(this, arguments);
+      };
+
+      function unlockVideos() {
+        while (unlockedVideos.length < 2) {
+          var video = createDocumentElement.call(document, "video");
+          video.load();
+          unlockedVideos.push(video);
+        }
+      }
+
+      ["touchend", "click", "keydown"].forEach(function (type) {
+        window.addEventListener(type, unlockVideos, true);
+      });
 
       createUnityInstance(canvas, {
         arguments: [],
